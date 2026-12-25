@@ -1,0 +1,17 @@
+# Your data: the database, logs, digests and profile live outside the repo by default
+# (JOBBUDDY_HOME, ~/.local/share/jobbuddy). These cover a home pointed inside the checkout.
+/data/
+*.db
+*.db-wal
+*.db-shm
+profile.json
+
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+frontend/node_modules/
+frontend/dist/
+src/jobbuddy/web/
+.env
